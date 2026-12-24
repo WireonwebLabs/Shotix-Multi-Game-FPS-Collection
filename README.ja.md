@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Shotix-Multi-Game-FPS-Collection?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Shotix-Multi-Game-FPS-Collection/total?style=flat-square" alt="Downloads" /></p>
 
-**Shotix** — A multi-game FPS collection with arena shooters and multiplayer matchups.
+**Shotix** — アリーナシューターと多人数対戦を収めた FPS コレクション。
 
-[**⬇ Download Shotix APK**](https://github.com/WireonwebLabs/Shotix-Multi-Game-FPS-Collection/releases/download/v15/Shotix-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/Shotix-Multi-Game-FPS-Collection/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/shotix)
+[**⬇ Shotix APK をダウンロード**](https://github.com/WireonwebLabs/Shotix-Multi-Game-FPS-Collection/releases/download/v15/Shotix-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/Shotix-Multi-Game-FPS-Collection/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/shotix)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Shotix banner" />
@@ -23,12 +23,12 @@
 
 ## 主な機能
 
-- **Growing FPS Collection:** a wide variety of casual first-person shooter titles.
-- **Optimized Mobile Controls:** smooth, responsive touch mechanics for mobile devices.
-- **Real-Time Matchups:** balanced multiplayer battles across diverse map layouts.
-- **Multiple Game Modes:** Team Deathmatch, Free-for-All, Capture the Flag and more.
-- **Vibrant Visual Effects:** striking neon styles and clean hit animations.
-- **Daily Milestones:** daily challenges and special events to track progression.
+- **拡充する FPS コレクション：** 様々な一人称シューターを一箇所に。
+- **最適化されたモバイル操作：** スマホ向けの滑らかなタッチ操作。
+- **リアルタイム対戦：** 多彩なマップでバランスの取れた多人数マッチ。
+- **複数のモード：** チームデスマッチ、フリーフォーオール、旗取りなど。
+- **鮮やかなエフェクト：** ネオン調の映像と爽快なヒットアニメーション。
+- **デイリーマイルストーン：** 日替わり課題とイベントで進捗を記録。
 
 ## インストール方法
 
@@ -41,4 +41,4 @@
 
 開発 [WireonwebLabs](https://wireonweblabs.netlify.app) · サポート: wireonweblabs@gmail.com
 
-<sub>キーワード: shotix, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>キーワード: shotix, fps, シューティング, android ゲーム, モバイルゲーム, apk ダウンロード</sub>

@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Shotix-Multi-Game-FPS-Collection?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Shotix-Multi-Game-FPS-Collection/total?style=flat-square" alt="Downloads" /></p>
 
-**Shotix** — A multi-game FPS collection with arena shooters and multiplayer matchups.
+**Shotix** — 第一人称射击合集，包含竞技场与多人对战。
 
-[**⬇ Download Shotix APK**](https://github.com/WireonwebLabs/Shotix-Multi-Game-FPS-Collection/releases/download/v15/Shotix-v15.apk) · [全部版本](https://github.com/WireonwebLabs/Shotix-Multi-Game-FPS-Collection/releases) · [官方网站](https://wireonweblabs.netlify.app/app/shotix)
+[**⬇ 下载 Shotix APK**](https://github.com/WireonwebLabs/Shotix-Multi-Game-FPS-Collection/releases/download/v15/Shotix-v15.apk) · [全部版本](https://github.com/WireonwebLabs/Shotix-Multi-Game-FPS-Collection/releases) · [官方网站](https://wireonweblabs.netlify.app/app/shotix)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Shotix banner" />
@@ -23,12 +23,12 @@
 
 ## 功能亮点
 
-- **Growing FPS Collection:** a wide variety of casual first-person shooter titles.
-- **Optimized Mobile Controls:** smooth, responsive touch mechanics for mobile devices.
-- **Real-Time Matchups:** balanced multiplayer battles across diverse map layouts.
-- **Multiple Game Modes:** Team Deathmatch, Free-for-All, Capture the Flag and more.
-- **Vibrant Visual Effects:** striking neon styles and clean hit animations.
-- **Daily Milestones:** daily challenges and special events to track progression.
+- **不断扩充的 FPS 合集：** 多种休闲第一人称射击作品汇聚一处。
+- **移动端优化操作：** 专为手机设计的流畅触控机制。
+- **实时对战：** 在多样地图上展开均衡的多人对抗。
+- **多种模式：** 团队死斗、自由混战、夺旗等。
+- **鲜明视觉效果：** 霓虹风格画面与利落命中动画。
+- **每日里程碑：** 每日挑战与特别活动助力成长。
 
 ## 安装方法
 
@@ -41,4 +41,4 @@
 
 开发团队 [WireonwebLabs](https://wireonweblabs.netlify.app) · 支持邮箱: wireonweblabs@gmail.com
 
-<sub>关键词: shotix, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>关键词: shotix, fps, 射击游戏, 安卓游戏, 手机游戏, apk 下载</sub>

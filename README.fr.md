@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Shotix-Multi-Game-FPS-Collection?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Shotix-Multi-Game-FPS-Collection/total?style=flat-square" alt="Downloads" /></p>
 
-**Shotix** — A multi-game FPS collection with arena shooters and multiplayer matchups.
+**Shotix** — Collection de FPS avec arènes de tir et matchs multijoueurs.
 
-[**⬇ Download Shotix APK**](https://github.com/WireonwebLabs/Shotix-Multi-Game-FPS-Collection/releases/download/v15/Shotix-v15.apk) · [Toutes les versions](https://github.com/WireonwebLabs/Shotix-Multi-Game-FPS-Collection/releases) · [Site web](https://wireonweblabs.netlify.app/app/shotix)
+[**⬇ Télécharger Shotix APK**](https://github.com/WireonwebLabs/Shotix-Multi-Game-FPS-Collection/releases/download/v15/Shotix-v15.apk) · [Toutes les versions](https://github.com/WireonwebLabs/Shotix-Multi-Game-FPS-Collection/releases) · [Site web](https://wireonweblabs.netlify.app/app/shotix)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Shotix banner" />
@@ -23,12 +23,12 @@
 
 ## Fonctionnalités
 
-- **Growing FPS Collection:** a wide variety of casual first-person shooter titles.
-- **Optimized Mobile Controls:** smooth, responsive touch mechanics for mobile devices.
-- **Real-Time Matchups:** balanced multiplayer battles across diverse map layouts.
-- **Multiple Game Modes:** Team Deathmatch, Free-for-All, Capture the Flag and more.
-- **Vibrant Visual Effects:** striking neon styles and clean hit animations.
-- **Daily Milestones:** daily challenges and special events to track progression.
+- **Collection FPS en croissance:** variété de jeux de tir à la première personne au même endroit.
+- **Commandes mobiles optimisées:** mécaniques tactiles fluides conçues pour mobile.
+- **Matchs en temps réel:** affrontements multijoueurs équilibrés sur diverses cartes.
+- **Multiples modes:** Match à mort par équipe, Chacun pour soi, Capture du drapeau et plus.
+- **Effets visuels vibrants:** styles néon saisissants et animations d'impact nettes.
+- **Jalons quotidiens:** défis et événements spéciaux pour suivre votre progression.
 
 ## Comment installer
 
@@ -41,4 +41,4 @@
 
 Créé par [WireonwebLabs](https://wireonweblabs.netlify.app) · Assistance: wireonweblabs@gmail.com
 
-<sub>Mots-clés: shotix, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>Mots-clés: shotix, fps, jeux de tir, jeux android, jeux mobiles, télécharger apk</sub>
